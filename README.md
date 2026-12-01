@@ -50,8 +50,9 @@ The installers are not signed yet, so Windows asks *"Do you want to allow this a
 unknown publisher to make changes to your device?"* when one runs. Each installer's SHA-256
 is listed in `markpad.json`, and MarkPad checks it before it installs an update.
 
-The *Source code* archives GitHub adds to every release hold only this page and its
-pictures: MarkPad's own source code is not published.
+The *Source code* archives GitHub adds to every release hold only this page, its pictures
+and the license agreement: MarkPad's own source code is not published.
 
-MarkPad is commercial software, © Optimax Technologies Inc. The installer shows its license
-agreement.
+MarkPad is commercial software, © Optimax Technologies Inc. Read its license agreement,
+**[LICENSE.md](LICENSE.md)**, before you download it: the installer shows the same agreement,
+to be accepted before it installs MarkPad.
