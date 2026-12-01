@@ -45,17 +45,34 @@ Pro's.
 
 ## Which file to download
 
-| File | What it is |
+The files of the newest release, **MarkPad 1.0 (2026.12.1.2213)**:
+
+| File | What it is | Size |
+| --- | --- | ---: |
+| `MarkPadSetup.msi` | The installer for 64-bit Windows, most computers | 5.4 MB (5,619,712 bytes) |
+| `MarkPadSetup-x86.msi` | The installer for 32-bit Windows | 4.5 MB (4,730,880 bytes) |
+| `markpad.json` | Not to download: what MarkPad reads to find out about a newer version | 1 KB (1,044 bytes) |
+
+Their SHA-256 hashes:
+
+| File | SHA-256 |
 | --- | --- |
-| `MarkPadSetup.msi` | The installer for 64-bit Windows, most computers |
-| `MarkPadSetup-x86.msi` | The installer for 32-bit Windows |
-| `markpad.json` | Not to download: what MarkPad reads to find out about a newer version |
+| `MarkPadSetup.msi` | `ebad08a42a373989cedaf466753bb65e65378bdd3d01ba7e40fe3d7072dab269` |
+| `MarkPadSetup-x86.msi` | `11573da339ca232b94e22c44b083fa8e7408479ffba1c375a3694a9654753f62` |
+| `markpad.json` | `fef66ef63dd8fe98df62246e906c8000746c86d76e67acbdd2e79b4e3d6bfa42` |
+
+To check a file you downloaded, compare its hash with the one above, for example in
+PowerShell:
+
+```powershell
+Get-FileHash .\MarkPadSetup.msi -Algorithm SHA256
+```
 
 MarkPad runs on Windows 10 and 11. It is a native program: the installer needs nothing else.
 
 The installers are not signed yet, so Windows asks *"Do you want to allow this app from an
 unknown publisher to make changes to your device?"* when one runs. Each installer's SHA-256
-is listed in `markpad.json`, and MarkPad checks it before it installs an update.
+is also in `markpad.json`, and MarkPad checks it before it installs an update.
 
 The *Source code* archives GitHub adds to every release hold only this page, its pictures,
 the license agreement, the guide and the manual: MarkPad's own source code is not published.
