@@ -41,10 +41,42 @@ to read before you download.
 ## Free and Pro
 
 MarkPad is one program. Without a license it is **MarkPad Free**; with a license key from
-Optimax it is **MarkPad Pro**; and once, for 30 days, it can be Pro on trial. Free opens and
-saves every Markdown file Pro writes. STEAM files, books, e-books opened as Markdown, saving
-as a web page, RTF, Word, PDF or an e-book, and code highlighted in its language's colors are
-Pro's.
+Optimax it is **MarkPad Pro**; and once, for 30 days, it can be Pro on trial, after which it
+is Free again. Your Markdown files are the same in either: Free opens and saves every
+Markdown file Pro writes.
+
+**MarkPad Free** is a whole Markdown editor: the formatted view and the raw Markdown, every
+kind of paragraph, links, pictures and tables, find and replace, spelling as you type,
+auto-correct, the Text menu's line endings, printing, Vim keys, the four themes, up to five
+documents open at once, unsaved changes kept aside and offered back after a crash, and
+updates.
+
+**MarkPad Pro** adds:
+
+- **Documents and files:** books, and folders opened as books; STEAM files; e-books (EPUB)
+  opened as Markdown; more than five documents at once, more windows, and a tab dragged out
+  to a window of its own; Save All, AutoSave, Move To, Rename and Import Markdown; a tab
+  pinned, several closed at once, and their paths and names copied; Reopen All Recent Files.
+- **Saving and printing:** saving as a web page, RTF, Word or an e-book, Export as PDF,
+  Print Preview, and printing with a stylesheet, headers and footers of its own.
+- **Writing:** the Underline, Subscript and Superscript commands; a heading's level changed
+  with Tab or a command; tables selected, made from text and back, and their columns dragged
+  wider; bookmarks, and links to a heading made for you; pictures renamed and deleted; your
+  own corrections and special characters, and the dates' formats; and the Text menu's
+  commands on paragraphs: case, sorting, joining, wrapping, prefixes and suffixes, spaces and
+  tabs.
+- **Finding:** regular expressions, and Find in Files with its results.
+- **Seeing:** the panes beside the text (the outline, links, images, bookmarks and find
+  results), where you drag them, and the outline's look; paragraph types and numbers beside
+  the text, and which paragraph markers show; Focus Mode; code highlighted in its language's
+  colors; how long an alert takes to fade.
+- **Making it your own:** stylesheets (Styles > Document Styles), the keys of every command
+  (Tools > Keyboard Shortcuts), the settings file, the front matter edited in File >
+  Properties, a document's own spelling language, and the color of the line under a word
+  spelled wrong.
+
+In Free, a Pro command is still on its menu, marked **PRO**: choosing it offers the trial.
+What you set up in Pro stays in Free, unused, and comes back when Pro does.
 
 ## Which file to download
 
