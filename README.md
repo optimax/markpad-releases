@@ -20,6 +20,9 @@ This repository holds MarkPad's **installers**, and nothing else. Download the n
 - **Standard Markdown.** CommonMark, read as the Markdig library reads it, with tables, task
   lists, strikethrough, subscript and superscript, YAML front matter, and MarkPad's own
   `==underline==`.
+- **Made your own.** Four themes; stylesheets for how every kind of paragraph looks, on the
+  screen and in print; your own keys for every command, or Vim's; panes where you drag them;
+  and the rest in **Tools > Options**. Stylesheets, keys and panes are MarkPad Pro's.  
 - **A native Windows program.** MarkPad draws the text itself, with Direct2D: there is no web
   browser inside it, and it needs no .NET or other runtime.
 - **Your work is kept safe.** Only the Markdown is saved to your files. Unsaved changes are
