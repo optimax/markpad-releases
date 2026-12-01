@@ -28,10 +28,12 @@ This repository holds MarkPad's **installers**, and nothing else. Download the n
   any time, and MarkPad looks once a day when it starts; **Download and Install** installs it
   when you say so.
 
-## The manual
+## The guide and the manual
 
-**[The user manual](user-manual.md)** tells everything MarkPad does, menu by menu: it is the
-manual MarkPad itself opens with **Help > User Manual** (F1), to read before you download.
+**[Getting Started](getting-started.md)** is a short tour of MarkPad, and **[the user
+manual](user-manual.md)** tells everything it does, menu by menu: they are the guide and the
+manual MarkPad itself opens with **Help > Getting Started** and **Help > User Manual** (F1),
+to read before you download.
 
 ## Free and Pro
 
@@ -56,7 +58,7 @@ unknown publisher to make changes to your device?"* when one runs. Each installe
 is listed in `markpad.json`, and MarkPad checks it before it installs an update.
 
 The *Source code* archives GitHub adds to every release hold only this page, its pictures,
-the license agreement and the manual: MarkPad's own source code is not published.
+the license agreement, the guide and the manual: MarkPad's own source code is not published.
 
 MarkPad is commercial software, © Optimax Technologies Inc. Read its license agreement,
 **[LICENSE.md](LICENSE.md)**, before you download it: the installer shows the same agreement,
